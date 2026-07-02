@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050816" />
+  <meta name="color-scheme" content="dark" />
+
+  <title>Coverage Area — Check Fiber Availability | SAI NETWORK</title>
+  <meta name="description" content="Check if SAI NETWORK fiber broadband is available in your area. Enter your PIN code or locality — instant results with installation timeline." />
+  <meta name="keywords" content="broadband coverage area, fiber availability check, PIN code check, SAI NETWORK service area, Bengaluru broadband" />
+  <link rel="canonical" href="https://sainetwork.in/coverage.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SAI NETWORK" />
+  <meta property="og:title" content="Coverage Area — SAI NETWORK" />
+  <meta property="og:description" content="Enter your PIN or area to see if we can light up your address today." />
+  <meta property="og:url" content="https://sainetwork.in/coverage.html" />
+  <meta property="og:image" content="https://sainetwork.in/assets/images/og-cover.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Coverage Area — SAI NETWORK" />
+  <meta name="twitter:description" content="Enter your PIN or area to see if we can light up your address today." />
+  <meta name="twitter:image" content="https://sainetwork.in/assets/images/og-cover.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230057ff'/%3E%3Cstop offset='1' stop-color='%2300d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Manrope,Arial,sans-serif' font-weight='800' font-size='28' fill='white'%3ESN%3C/text%3E%3C/svg%3E" />
+
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- Header injected -->
+
+  <main>
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero" aria-labelledby="coverage-title">
+      <div class="aurora aurora-blue" aria-hidden="true"></div>
+      <div class="aurora aurora-cyan" aria-hidden="true"></div>
+
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb" data-reveal="fade">
+          <a href="index.html">Home</a>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <span>Coverage</span>
+        </nav>
+
+        <span class="eyebrow" data-reveal="fade"><span class="dot"></span> 400+ km of own fiber</span>
+
+        <h1 id="coverage-title" data-reveal="up" style="--reveal-delay: 100ms;">
+          Is your address <span class="gradient-text">already lit?</span>
+        </h1>
+
+        <p class="lead" data-reveal="up" style="--reveal-delay: 200ms;">
+          We're rapidly expanding. Enter your area name or 6-digit PIN code and
+          we'll tell you right away — no phone calls needed.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== COVERAGE CHECKER ===================== -->
+    <section class="section" style="padding-top: 1rem;" aria-labelledby="check-title">
+      <div class="container">
+        <h2 id="check-title" class="sr-only">Coverage checker</h2>
+
+        <div class="coverage-check" data-reveal="up">
+          <form id="coverage-form" class="row-inputs" onsubmit="return false;" novalidate>
+            <div class="form-group">
+              <label for="cf-area">Area / Locality</label>
+              <input class="form-control" type="text" id="cf-area" name="area"
+                     placeholder="e.g. Koramangala, HSR" autocomplete="off" />
+            </div>
+            <div class="form-group">
+              <label for="cf-pin">PIN code</label>
+              <input class="form-control" type="text" id="cf-pin" name="pin"
+                     inputmode="numeric" maxlength="6" pattern="[0-9]{6}"
+                     placeholder="6-digit PIN" autocomplete="postal-code" />
+            </div>
+            <div class="form-group">
+              <label style="visibility: hidden;">.</label>
+              <button type="submit" class="btn btn-primary btn-lg" id="cf-check">
+                Check Now
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </form>
+
+          <p class="form-note">Enter <strong>either</strong> the locality name or PIN — we'll figure out the rest.</p>
+
+          <div class="chip-row" id="popular-chips">
+            <span class="text-dim" style="font-size: 0.8rem; align-self: center; letter-spacing: 0.08em;">POPULAR:</span>
+            <button type="button" class="chip-btn" data-quick="Koramangala">Koramangala</button>
+            <button type="button" class="chip-btn" data-quick="HSR Layout">HSR Layout</button>
+            <button type="button" class="chip-btn" data-quick="Indiranagar">Indiranagar</button>
+            <button type="button" class="chip-btn" data-quick="Whitefield">Whitefield</button>
+            <button type="button" class="chip-btn" data-quick="Jayanagar">Jayanagar</button>
+          </div>
+
+          <!-- Result banner (dynamically populated) -->
+          <div class="coverage-result" id="cf-result" role="status" aria-live="polite">
+            <div class="result-icon" aria-hidden="true"></div>
+            <div style="flex: 1;">
+              <h3 id="cf-title"></h3>
+              <p id="cf-message"></p>
+              <div class="row" id="cf-actions"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MAP VISUAL ===================== -->
+    <section class="section" aria-labelledby="map-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-reveal="fade"><span class="dot"></span> Our footprint</span>
+          <h2 id="map-title" class="section-title-sm" data-reveal="up" style="--reveal-delay: 80ms;">
+            Fiber across <span class="gradient-text-blue">the city</span>
+          </h2>
+          <p class="section-lead" data-reveal="up" style="--reveal-delay: 160ms;">
+            The map shows our current coverage clusters. Green nodes are live
+            today, amber nodes are launching in the next quarter.
+          </p>
+        </header>
+
+        <div class="coverage-map" data-reveal="up" aria-label="Coverage map visual">
+          <!-- Central hub -->
+          <div class="hub">SAI Hub</div>
+
+          <!-- Available nodes (green) -->
+          <span class="node on"   style="left: 20%; top: 25%;"></span>
+          <span class="label"     style="left: 20%; top: 20%;">Malleswaram</span>
+
+          <span class="node on"   style="left: 32%; top: 60%;"></span>
+          <span class="label"     style="left: 32%; top: 55%;">Jayanagar</span>
+
+          <span class="node on"   style="left: 68%; top: 30%;"></span>
+          <span class="label"     style="left: 68%; top: 25%;">Indiranagar</span>
+
+          <span class="node on"   style="left: 72%; top: 65%;"></span>
+          <span class="label"     style="left: 72%; top: 60%;">HSR Layout</span>
+
+          <span class="node on"   style="left: 42%; top: 82%;"></span>
+          <span class="label"     style="left: 42%; top: 88%;">Koramangala</span>
+
+          <span class="node on"   style="left: 82%; top: 48%;"></span>
+          <span class="label"     style="left: 88%; top: 48%;">Whitefield</span>
+
+          <!-- Coming soon (amber) -->
+          <span class="node soon" style="left: 15%; top: 75%;"></span>
+          <span class="label"     style="left: 15%; top: 82%;">Basavanagudi · Soon</span>
+
+          <span class="node soon" style="left: 88%; top: 20%;"></span>
+          <span class="label"     style="left: 88%; top: 14%;">Hebbal · Soon</span>
+        </div>
+
+        <div class="row mt-3" style="justify-content: center;">
+          <span class="legend-row"><span class="dot-mini on"></span> Live now</span>
+          <span class="legend-row"><span class="dot-mini soon"></span> Launching this quarter</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVED NEIGHBORHOODS ===================== -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="live-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-reveal="fade"><span class="dot"></span> Currently live</span>
+          <h2 id="live-title" class="section-title-sm" data-reveal="up" style="--reveal-delay: 80ms;">
+            Neighborhoods we serve today
+          </h2>
+        </header>
+
+        <div class="hood-grid" data-reveal="up" id="live-hoods">
+          <!-- rendered by JS from COVERAGE dataset -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPANSION ROADMAP ===================== -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="soon-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-reveal="fade"><span class="dot"></span> Coming soon</span>
+          <h2 id="soon-title" class="section-title-sm" data-reveal="up" style="--reveal-delay: 80ms;">
+            Where we're lighting up next
+          </h2>
+        </header>
+
+        <div class="hood-grid" data-reveal="up" id="soon-hoods">
+          <!-- rendered by JS -->
+        </div>
+
+        <p class="text-center text-dim mt-4" style="font-size: 0.85rem;">
+          Timelines are indicative — sign up for updates and we'll tell you the moment we're ready.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner" data-reveal="zoom">
+          <span class="chip">Not on the map?</span>
+          <h2 class="mt-2">Request coverage <span class="gradient-text-blue">for your street</span></h2>
+          <p>
+            Enough requests from a locality and it jumps to the top of our
+            deployment schedule. Drop your details and we'll keep you posted.
+          </p>
+          <div class="row">
+            <a href="contact.html?service=Request%20Coverage" class="btn btn-primary btn-lg">
+              Request Coverage
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="tel:+919876543210" class="btn btn-red btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Talk to Sales
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer + floaters injected -->
+
+  <script defer src="assets/data/site.js"></script>
+  <script defer src="assets/js/script.js"></script>
+
+  <script defer>
+    /* ========================================
+       Coverage dataset (edit this to expand)
+       status: "available" | "soon"
+       ETA is used for "soon" entries only.
+    ======================================== */
+    const COVERAGE = [
+      /* Available */
+      { area: "Koramangala",   pin: "560095", status: "available" },
+      { area: "HSR Layout",    pin: "560102", status: "available" },
+      { area: "Indiranagar",   pin: "560038", status: "available" },
+      { area: "Whitefield",    pin: "560066", status: "available" },
+      { area: "Marathahalli",  pin: "560037", status: "available" },
+      { area: "Bellandur",     pin: "560103", status: "available" },
+      { area: "Jayanagar",     pin: "560041", status: "available" },
+      { area: "JP Nagar",      pin: "560078", status: "available" },
+      { area: "BTM Layout",    pin: "560076", status: "available" },
+      { area: "Banashankari",  pin: "560070", status: "available" },
+      { area: "Malleswaram",   pin: "560003", status: "available" },
+      { area: "Rajajinagar",   pin: "560010", status: "available" },
+      { area: "Yeshwanthpur",  pin: "560022", status: "available" },
+      { area: "Ulsoor",        pin: "560008", status: "available" },
+      { area: "MG Road",       pin: "560001", status: "available" },
+      { area: "Kalyan Nagar",  pin: "560043", status: "available" },
+      { area: "Frazer Town",   pin: "560005", status: "available" },
+      { area: "Domlur",        pin: "560071", status: "available" },
+      { area: "CV Raman Nagar",pin: "560093", status: "available" },
+      { area: "Hoodi",         pin: "560048", status: "available" },
+
+      /* Coming soon */
+      { area: "Sarjapur Road", pin: "560035", status: "soon", eta: "Q3 2026" },
+      { area: "Electronic City",pin: "560100",status: "soon", eta: "Q3 2026" },
+      { area: "Basavanagudi",  pin: "560004", status: "soon", eta: "Q4 2026" },
+      { area: "Hebbal",        pin: "560024", status: "soon", eta: "Q4 2026" },
+      { area: "RR Nagar",      pin: "560098", status: "soon", eta: "Q1 2027" },
+      { area: "Nagarbhavi",    pin: "560072", status: "soon", eta: "Q1 2027" },
+      { area: "Kengeri",       pin: "560060", status: "soon", eta: "Q1 2027" },
+      { area: "Kammanahalli",  pin: "560084", status: "soon", eta: "Q4 2026" }
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      /* Render live + soon neighborhood grids */
+      const liveWrap = document.getElementById("live-hoods");
+      const soonWrap = document.getElementById("soon-hoods");
+      if (liveWrap && soonWrap) {
+        COVERAGE
+          .filter(h => h.status === "available")
+          .sort((a, b) => a.area.localeCompare(b.area))
+          .forEach(h => {
+            const el = document.createElement("a");
+            el.href = `contact.html?area=${encodeURIComponent(h.area)}`;
+            el.className = "hood available";
+            el.innerHTML = `<span class="name"><span class="dot-mini"></span>${h.area}</span><span class="pin">${h.pin}</span>`;
+            liveWrap.appendChild(el);
+          });
+
+        COVERAGE
+          .filter(h => h.status === "soon")
+          .sort((a, b) => a.area.localeCompare(b.area))
+          .forEach(h => {
+            const el = document.createElement("a");
+            el.href = `contact.html?service=Notify%20Coverage&area=${encodeURIComponent(h.area)}`;
+            el.className = "hood soon";
+            el.innerHTML = `<span class="name"><span class="dot-mini"></span>${h.area}</span><span class="pin">${h.eta || "Coming soon"}</span>`;
+            soonWrap.appendChild(el);
+          });
+      }
+
+      /* Coverage checker logic */
+      const areaIn = document.getElementById("cf-area");
+      const pinIn  = document.getElementById("cf-pin");
+      const form   = document.getElementById("coverage-form");
+      const result = document.getElementById("cf-result");
+      const rTitle = document.getElementById("cf-title");
+      const rMsg   = document.getElementById("cf-message");
+      const rIcon  = result.querySelector(".result-icon");
+      const rActs  = document.getElementById("cf-actions");
+
+      const ICONS = {
+        available: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+        soon:      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+        none:      `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>`
+      };
+
+      function findMatch(area, pin) {
+        const a = (area || "").trim().toLowerCase();
+        const p = (pin  || "").trim();
+        if (p) {
+          const byPin = COVERAGE.find(h => h.pin === p);
+          if (byPin) return byPin;
+        }
+        if (a.length >= 3) {
+          const byArea = COVERAGE.find(h => h.area.toLowerCase().includes(a));
+          if (byArea) return byArea;
+        }
+        return null;
+      }
+
+      function show(state, hood, query) {
+        result.className = "coverage-result is-visible is-" + state;
+        rIcon.innerHTML  = ICONS[state] || ICONS.none;
+        rActs.innerHTML  = "";
+
+        const label = hood ? `${hood.area} · PIN ${hood.pin}` : (query || "your address");
+
+        if (state === "available") {
+          rTitle.textContent = `Great news — ${label} is live!`;
+          rMsg.innerHTML     = `We can install fiber at your address <strong>as soon as today</strong>. Pick a plan and we'll call to confirm your slot.`;
+          rActs.innerHTML = `
+            <a href="contact.html?area=${encodeURIComponent(hood.area)}" class="btn btn-primary">
+              Book Installation
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="plans.html" class="btn btn-ghost">See Plans</a>`;
+        } else if (state === "soon") {
+          rTitle.textContent = `${label} is launching soon`;
+          rMsg.innerHTML     = `We're rolling out fiber in your area — target <strong>${hood.eta || "next quarter"}</strong>. Leave your details and we'll notify you the moment we're ready.`;
+          rActs.innerHTML = `
+            <a href="contact.html?service=Notify%20Coverage&area=${encodeURIComponent(hood.area)}" class="btn btn-primary">
+              Notify Me
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>`;
+        } else {
+          rTitle.textContent = `Not on our map yet`;
+          rMsg.innerHTML     = `We couldn't find <strong>${query || "that area"}</strong> in our current or planned coverage. Request coverage below — enough requests in a locality pushes it up our roadmap fast.`;
+          rActs.innerHTML = `
+            <a href="contact.html?service=Request%20Coverage" class="btn btn-primary">
+              Request Coverage
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="tel:+919876543210" class="btn btn-red">Call Sales</a>`;
+        }
+
+        // Smooth-scroll the result into view
+        result.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+
+      function runSearch() {
+        const area = areaIn.value;
+        const pin  = pinIn.value;
+        if (!area && !pin) {
+          show("none", null, "");
+          rTitle.textContent = "Enter an area or PIN";
+          rMsg.textContent   = "Type your locality name or 6-digit PIN code above and hit Check Now.";
+          rActs.innerHTML    = "";
+          return;
+        }
+        const hit = findMatch(area, pin);
+        const q = area || `PIN ${pin}`;
+        if (hit) show(hit.status, hit, q);
+        else     show("none", null, q);
+      }
+
+      form.addEventListener("submit", (e) => { e.preventDefault(); runSearch(); });
+      document.getElementById("popular-chips").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-quick]");
+        if (!btn) return;
+        areaIn.value = btn.dataset.quick;
+        pinIn.value  = "";
+        runSearch();
+      });
+
+      /* Auto-run from ?pin= or ?area= query string (e.g. from Home PIN box) */
+      const params = new URLSearchParams(location.search);
+      const qpPin  = params.get("pin");
+      const qpArea = params.get("area");
+      if (qpPin || qpArea) {
+        if (qpPin)  pinIn.value  = qpPin;
+        if (qpArea) areaIn.value = qpArea;
+        runSearch();
+      }
+    });
+  </script>
+</body>
+</html>

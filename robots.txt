@@ -1,0 +1,15 @@
+# robots.txt for SAI NETWORK — https://sainetwork.in/
+# Allow all crawlers to index the public site.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Optional: block heavy asset crawlers if bandwidth is a concern
+# (uncomment to enable — leaves search-engine bots unaffected)
+# User-agent: AhrefsBot
+# Disallow: /
+# User-agent: SemrushBot
+# Disallow: /
+
+Sitemap: https://sainetwork.in/sitemap.xml

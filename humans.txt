@@ -1,0 +1,23 @@
+/* TEAM */
+    Founder & CEO: Suresh Rao
+    Head of Operations: Priya Nair
+    Lead Network Engineer: Arjun Kumar
+    Customer Success: Meera Iyer
+    From: Bengaluru, India
+
+/* SITE */
+    Last update: 2026-07-03
+    Language: English (en-IN)
+    Doctype: HTML5
+    Standards: HTML5, CSS3, ES2020
+    Components: Vanilla HTML, Tailwind-inspired custom CSS, Vanilla JavaScript
+    Software: EmailJS (contact form), Google Maps (embed)
+
+/* THANKS */
+    To our thousands of home & business customers who trust us
+    with their internet every day. This whole thing exists because
+    of you.
+
+/* CONTACT */
+    Email: hello@sainetwork.in
+    Phone: +91 98765 43210
